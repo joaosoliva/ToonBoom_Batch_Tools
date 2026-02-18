@@ -9,6 +9,7 @@ from core.registry import ToolRegistry
 
 from tools.mp4_splitter import MP4SplitterTool
 from tools.scene_setup import SceneSetupTool
+from tools.mov_join_overlay import MovJoinOverlayTool
 
 CONFIG_PATH = Path("config.json")
 
@@ -41,6 +42,7 @@ def main():
     registry = ToolRegistry()
     registry.register(MP4SplitterTool)
     registry.register(SceneSetupTool)
+    registry.register(MovJoinOverlayTool)
 
     nb = ttk.Notebook(root)
     nb.pack(fill="both", expand=True)
